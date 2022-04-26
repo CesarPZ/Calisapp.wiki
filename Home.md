@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/CesarPZ/Calisapp/blob/main/images/calisapp.png" alt="alt text" height="300">
+  <img src="https://github.com/CesarPZ/Calisapp/blob/main/images/calisapp.png" alt="alt text" height="200">
 </p>
 
 ### Motivación:
