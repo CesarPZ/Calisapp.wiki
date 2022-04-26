@@ -1,9 +1,11 @@
+<p align="center">
+  <img src="https://github.com/CesarPZ/Calisapp/blob/main/images/calisapp.png" alt="alt text" height="300">
+</p>
 
-
-### Motivación del proyecto:
+### Motivación:
 
 FALTA MOTIVACION!!!!
 
-### Objetivo del proyecto:
+### Objetivo:
 
 FALTA OBJETIVO!!!!
