@@ -4,7 +4,7 @@
 
 ### Motivación:
 
-FALTA MOTIVACION!!!!
+Generar una app con el fin de proporcionar planes de entrenamiento como ejercicios variados y rutinas con el fin de ayudar a la gente autodidacta.
 
 ### Objetivo:
 
