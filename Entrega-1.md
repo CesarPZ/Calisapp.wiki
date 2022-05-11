@@ -20,4 +20,18 @@
 ##
 ### <u>CON CAMBIOS</u>
 ### Cargar una rutina: 
-- El usuario puede seleccionar ejercicios pre-cargados en la aplicación para poder armar una rutina propia 
+- Generar rutina según el nivel: 
+    - El usuario puede elegir una rutina ya cargada en la aplicación de acuerdo a su nivel de entrenamiento (nivel principiante, intermedio 
+      o avanzado). 
+    - Debe ingresar la cantidad de semanas que quiere realizar la rutina (entre 1 y 20).
+    - Debe elegir un día de la semana para realizar la rutina.
+    - Una vez cargados todos los datos se activa el botón "iniciar rutina".
+    - Visualización de todas las rutinas de un usuario en forma de acordeón.
+- Generar rutina personalizada:
+    - El usuario puede seleccionar ejercicios pre-cargados en la aplicación para poder armar una rutina propia.
+    - Debe elegir un nombre para la rutina.
+    - Debe ingresar la cantidad de semanas que quiere realizar la rutina (entre 1 y 20).
+    - Debe elegir un día de la semana para realizar la rutina.
+    - Agrega los ejercicios que desea realizar.
+    - Una vez cargados todos los datos se activa el botón "iniciar rutina".
+    - Visualización de todas las rutinas de un usuario en forma de acordeón.
