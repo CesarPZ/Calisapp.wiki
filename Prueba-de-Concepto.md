@@ -1,7 +1,7 @@
 ## Caso de uso
 
 <p align="center">
-  <img src="https://github.com/CesarPZ/Calisapp/blob/main/images/CasosPruebaConcepto.jpg" alt="alt text" height="600">
+  <img src="https://github.com/CesarPZ/Calisapp/blob/main/images/CasosPruebaConcepto.jpg" alt="alt text" height="800">
 </p>
 
 ##
