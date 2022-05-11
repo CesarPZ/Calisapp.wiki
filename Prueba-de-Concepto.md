@@ -10,7 +10,7 @@
 - El usuario tiene la posibilidad de buscar rutinas ya armadas de acuerdo a su nivel de entrenamiento (principiante, intermedio, avanzado).
 
 ### Cargar una rutina: 
-- Poder seleccionar ejercicios pre-cargados en la aplicación para poder armar una rutina propia y que se guarde en la base de datos.
+- El usuario puede seleccionar ejercicios pre-cargados en la aplicación para poder armar una rutina propia y que se guarde en la base de datos.
 
 ### Modificar una rutina: 
 - Que se pueda editar una rutina (o sea que se pueda cambiar de ejercicio, modificar la cantidad de repeticiones y de series). 
