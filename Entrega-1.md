@@ -6,7 +6,7 @@
 
 ##
 
-### NUEVO
+### <u>NUEVO</u>
 ### Registrar usuario:
 - Un usuario se puede registrar en la aplicación completando un formulario con sus datos (nombre, email, password). No se podrá registrar de forma exitosa si no completa los datos correspondientes o si hay un mismo email ya registrado.
 
@@ -18,6 +18,6 @@
 - Que se pueda visualizar en un calendario la rutina distribuida en la semana.
 
 ##
-### CON CAMBIOS
+### <u>CON CAMBIOS</u>
 ### Cargar una rutina: 
 - El usuario puede seleccionar ejercicios pre-cargados en la aplicación para poder armar una rutina propia 
