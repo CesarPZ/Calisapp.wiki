@@ -7,14 +7,14 @@
 ##
 
 ### Buscar rutinas:
-- Que el usuario tenga la posibilidad de buscar rutinas ya armadas de acuerdo a su estado (principiante, intermedio, avanzado).
+- El usuario tiene la posibilidad de buscar rutinas ya armadas de acuerdo a su nivel de entrenamiento (principiante, intermedio, avanzado).
 
 ### Cargar una rutina: 
-- Poder seleccionar ejercicios ya pre-cargados para poder armar una rutina propia y que se guarde en la base de datos.
+- Poder seleccionar ejercicios pre-cargados en la aplicación para poder armar una rutina propia y que se guarde en la base de datos.
 
-### Bonus 1: 
-- Que se pueda modificar una rutina (o sea que se pueda cambiar de ejercicio o de cantidad de repeticiones). 
+### Modificar una rutina: 
+- Que se pueda editar una rutina (o sea que se pueda cambiar de ejercicio, modificar la cantidad de repeticiones y de series). 
 
-### Bonus 2: 
+### Visualizar en calendario: 
 - Que se pueda visualizar en un calendario la rutina distribuida en la semana.
 
