@@ -13,8 +13,8 @@
 - El usuario puede seleccionar ejercicios pre-cargados en la aplicación para poder armar una rutina propia y que se guarde en la base de datos.
 
 ### Modificar una rutina: 
-- Que se pueda editar una rutina (o sea que se pueda cambiar de ejercicio, modificar la cantidad de repeticiones y de series). 
+- El usuario puede editar una rutina (o sea que pueda cambiar de ejercicio, modificar la cantidad de repeticiones y de series). 
 
 ### Visualizar en calendario: 
-- Que se pueda visualizar en un calendario la rutina distribuida en la semana.
+- El usuario puede visualizar en un calendario la rutina distribuida en la semana.
 
