@@ -15,7 +15,7 @@
 - El usuario puede cerrar sesión apretando el botón “salir” y será enviado a la página principal.
 
 ### Visualizar en calendario: 
-- Que se pueda visualizar en un calendario la rutina distribuida en la semana.
+- El usuario puede visualizar en un calendario la rutina seleccionada distribuida en día y la cantidad de semanas que eligió.
 
 ##
 ### <u>CON CAMBIOS</u>
