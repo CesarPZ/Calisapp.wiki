@@ -1,5 +1,8 @@
+## Casos de uso
 
-https://github.com/CesarPZ/Calisapp/blob/main/images/CasosEntrega2.jpg
+<p align="center">
+  <img src="https://github.com/CesarPZ/Calisapp/blob/main/images/CasosEntrega2.jpg" alt="alt text" height="800">
+</p>
 
 ##
 
