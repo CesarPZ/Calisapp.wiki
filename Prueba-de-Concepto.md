@@ -15,6 +15,7 @@
 ### Modificar una rutina: 
 - El usuario puede editar una rutina (o sea que pueda cambiar de ejercicio, modificar la cantidad de repeticiones y de series). 
 
+### <u>Sin terminar</u>
 ### Visualizar en calendario: 
 - El usuario puede visualizar en un calendario la rutina distribuida en la semana.
 
