@@ -16,6 +16,10 @@
 ### Puntuar rutina: 
 - El usuario puede puntuar la rutina elegida mediante estrellas, siendo la máxima puntuación la de 5 estrellas.
 
+### Visualizar estados de ánimo: 
+- Dentro del Calendario el usuario puede seleccionar un estado de ánimo para indicar como le fue en una rutina, si realizó o no la rutina.
+El estado de ánimo se visualizará en el calendario por medio de un emoticon.
+
 ##
 ### <u>CON CAMBIOS</u>
 ### Cargar una rutina: 
