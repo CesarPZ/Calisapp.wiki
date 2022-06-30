@@ -15,4 +15,4 @@
 - Puede ir visualizando ejercicio por ejercicio de la rutina seleccionada.
 
 ### Seleccionar estado de ánimo: 
-- El usuario al finalizar la rutina puede seleccionar el estado de ánimo por medio de un emoticón como le fue en la rutina.
+- El usuario al finalizar la rutina puede seleccionar el estado de ánimo por medio de un emoticón para indicar como le fue en la rutina, si realizó o no la rutina, etc.
