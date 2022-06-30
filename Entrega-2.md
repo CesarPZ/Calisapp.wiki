@@ -18,7 +18,7 @@
 
 ### Visualizar estados de ánimo: 
 - Dentro del Calendario el usuario puede seleccionar un estado de ánimo para indicar como le fue en una rutina, si realizó o no la rutina, etc.
-- El estado de ánimo se visualizará en el calendario por medio de un emoticon.
+- El estado de ánimo se visualizará en el calendario por medio de un emoticón.
 
 ##
 ### <u>CON CAMBIOS</u>
